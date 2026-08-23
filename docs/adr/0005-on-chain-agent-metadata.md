@@ -74,8 +74,8 @@ makes the creation cost variable in a way the fixed `_paymentAmount` does not
 reflect.
 
 Metadata cannot be corrected. There is no setter for any field of `TokenInfo` —
-a typo in a ticker, a broken link, or a changed website is permanent for that
-agent on that chain. This is the direct trade against the database option, and
+a typo in a ticker, a link that stops resolving, or a changed website is
+permanent for that agent on that chain. This is the direct trade against the database option, and
 it is the cost the decision accepts most consciously.
 
 Each record is stored twice, so both writes are paid at launch. The array serves
