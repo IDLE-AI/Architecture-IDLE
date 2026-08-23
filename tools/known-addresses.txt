@@ -1,0 +1,23 @@
+# Deployed contract addresses referenced by this documentation.
+#
+# Every entry below is copied verbatim from Frontend-IDLE/src/contracts/ or,
+# in the final case, from SmartContract-IDLE/contracts/FactoryToken.sol.
+# Nothing may be added to this file that is not present in one of those
+# sources. Check 5 in tools/verify-docs.sh fails the build if the
+# documentation names an address that is not listed here.
+
+0xbE2097440Fb3bCbbF529b53DaC993B6F22CB09f6  TokenAddress
+0xdBFFbFE94E21Ab4ff2397f4425511f6e1908625D  TokenAddressManta
+0x1CA16cb7E040b4a2c1BA7B44bc508776e348EF9d  TokenAddressSonic
+0xC6Ed35c1577029d7888259CC3FFAA13071156537  FactoryTokenAddress
+0x1EeD30A26C683e747e9661D71614bd1db5aD2111  FactoryTokenAddressManta
+0x05b9D08a2EBE670B506c667886e338187F7e1efa  FactoryTokenAddressSonic
+0x608a23Fab08dE9f305A574C5b7C9E8BD694709e4  FactoryTokenAddressEDUChainTestnet
+0x9d2de8DD1ef4fc2917a8d4D110eA6042Fc09f3b4  swapAddress
+0x09c9078bA0d857c393f532FA67d442E7E92eF356  swapAddressSonic
+0x6f672cDCb715bdE68AEEE704EFBBD6fD734e40eB  swapAddressEDUChainTestnet
+0xC448a7c8bF21A30B3ff292462a6526fE59d831cB  IDLE_TOKEN_ADDRESS
+0x116Aac1D95f32D699ABaf48a781BE83b8c4F8b43  FACTORY_EXCHANGE_ADDRESS
+0x10a136A17F28bcF1e532dC19e592728E4571a655  AI_INTERACTION_ADDRESS
+0xB53F9688e99D34EF93392F88fD01d6E5651d8CfA  Hardcoded developer allocation recipient (FactoryToken.sol)
+0x0000000000000000000000000000000000000000  ETH sentinel
